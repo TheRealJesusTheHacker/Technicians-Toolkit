@@ -42,15 +42,11 @@ TechniciansToolkit/
     Aegis.exe                Aegis
     _internal/               Aegis's support folder (part of the tool)
     README-PORTABLE.txt      Aegis's own readme, inside its folder as shipped
-
-  SphinxPortable/            Sphinx's own folder, exactly as its portable ships
-    Sphinx.exe               Sphinx
-    portable.txt             Sphinx's empty portable marker, as shipped
 ```
 
 Beerus appears in both its forms: the Portable app as files (the `Beerus` folder above), and the Live Boot image not at all — it is a separate stick, accounted for in the manifest as a link (see below).
 
-**The one rename, stated openly:** six of the eight portable editions carry a file named `README-PORTABLE.txt` at their top level, each with different contents. In the bundle each of those is kept as `README-PORTABLE-<Tool>.txt` — contents byte-identical to the tool's own readme; only the name is qualified, so nothing overwrites anything. The manifest records the final name per tool, and the bundle's manifest notes say the same. Aegis's readme sits inside its `Aegis/` folder and keeps its own name, and Sphinx's portable carries no readme at all, so neither is renamed. Nothing else is renamed, moved, or added.
+**The one rename, stated openly:** six of the seven portable editions carry a file named `README-PORTABLE.txt` at their top level, each with different contents. In the bundle each of those is kept as `README-PORTABLE-<Tool>.txt` — contents byte-identical to the tool's own readme; only the name is qualified, so nothing overwrites anything. The manifest records the final name per tool, and the bundle's manifest notes say the same. Aegis's readme sits inside its `Aegis/` folder and keeps its own name, so it is not renamed. Nothing else is renamed, moved, or added.
 
 ## Running each tool
 
@@ -63,7 +59,7 @@ Beerus appears in both its forms: the Portable app as files (the `Beerus` folder
 - **Aegis** — open the `Aegis` folder and run `Aegis.exe`. Aegis keeps almost nothing anywhere else — a small settings file holding the two timing choices, and, since v1.0.5, a small vault-state file holding check values only (the newest state of each vault Aegis has seen on that computer, remembered outside the vault file as its rollback tripwire — no vault content, no file names): its vaults are single sealed files you name and place yourself.
 - **Beerus Portable** — run `Beerus/Beerus.exe`. It keeps its work records beside its start file, inside this folder: certificates of destruction land in `Beerus/certificates/`, and its file, folder, and free-space wipe reports in `Beerus/certificates/reports/` — your job records, and they travel with the folder. Whole-drive mode ships disarmed: arming it is a deployment act by Sentinel, not a setting in the app (its own readme, `README-PORTABLE-Beerus.txt`, explains). The file/folder and free-space modes are live behind their consent gates.
 - **Beerus — Live Boot** — the bootable form, intentionally never files here: get the image from [Beerus's repo](https://github.com/TheRealJesusTheHacker/Beerus.exe), flash a **separate** USB with it, and boot the target machine from that stick.
-- **Sphinx** — the kit's eighth member **is in this bundle** (from bundle v1.1.0): its portable folder `SphinxPortable/` — `Sphinx.exe` plus the empty `portable.txt` marker, exactly as its portable ships — sits in this folder, pinned from its v1.0.1 release (bundle v1.1.0 carried v1.0.0). The manifest accounts for it as a bundled tool and its launcher card carries a working Launch.
+- **Sphinx** — the kit's eighth member in bundles 1.1.0–1.2.0, **removed from the kit by the owner's ruling (2026-11-19, confirmed 2026-11-20)**: from bundle 1.4.0 on, its files do not ship here. The bundles that carried it stand as released.
 
 ## Rules of the folder
 

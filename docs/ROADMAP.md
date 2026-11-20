@@ -19,6 +19,8 @@ One download, one USB, the whole kit. A bundle release is **assembled** — pull
 
 - **M6 — The kit is complete at eight (2026-10-23).** Sphinx published its first release (**v1.0.0**) and was ingested the same day: **bundle v1.1.0** carries all eight members as files — the manifest's `absent` list is empty for the first time, and only Beerus's Live Boot remains a link, as it must. From here the bundle's work is the standing sync rule: every member release moves its pin in the same change-set.
 
+- **M7 — The kit returns to seven (2026-11-20).** Sphinx is removed from the kit by the owner's ruling (2026-11-19, confirmed 2026-11-20). **Bundle v1.4.0** is the first bundle assembled without it: seven members, the manifest's `absent` list still empty, and only Beerus's Live Boot a link. The same change-set moves three pins to their newest versions of record (Argus v1.2.14, VectorZip v1.2.11, Aegis v1.1.2). The assembly ran from the estate's own archive of record — GitHub is suspended, so the assembler's downloads were served locally while every verification step ran unchanged — and the bundle is staged, not published: publication follows the owner's call. Bundles 1.1.0–1.2.0, which carried Sphinx, stand as released.
+
 ## Bundle versioning
 
 - The bundle has its own version (`v0.1.0`, `v0.2.0`, …) that increments on every assembled release.
