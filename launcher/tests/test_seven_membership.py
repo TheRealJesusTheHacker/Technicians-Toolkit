@@ -59,12 +59,16 @@ ENTRYPOINTS = [t["entrypoint"] for t in SEVEN]
 # The seven bundled pins of record. Bundle 1.4.0 assembled the
 # previous Charon / Lazarus / Beerus pins; the 2026-11-30 pin sync
 # moved those three, and these are the pins the next assembly
-# builds from.
+# builds from. The same day's owner correction then repointed
+# Charon to the 2026-11-25 bug-hunt build (tag v1.0.6-bughunt,
+# commit fc1da15): the fixes were found and made there, so that
+# is the 1.0.6 the kit builds from; the October v1.0.6 tag
+# (263b24b) stands as history.
 EXPECTED_PINS = [
     ("Argus", "1.2.14", "v1.2.14", "ArgusPortable.zip"),
     ("NitroCore", "1.1.6", "v1.1.6", "NitroCorePortable.zip"),
     ("VectorZip", "1.2.11", "v1.2.11", "VectorZipPortable.zip"),
-    ("Charon", "1.0.6", "v1.0.6", "CharonPortable.zip"),
+    ("Charon", "1.0.6", "v1.0.6-bughunt", "CharonPortable.zip"),
     ("Lazarus", "1.0.5", "v1.0.5", "LazarusPortable.zip"),
     ("Aegis", "1.1.2", "v1.1.2", "AegisPortable.zip"),
     ("Beerus", "0.6.4", "v0.6.4", "BeerusPortable.zip"),

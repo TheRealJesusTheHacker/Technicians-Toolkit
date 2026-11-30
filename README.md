@@ -36,7 +36,7 @@ This repository is the bundle's home — its documentation, its live portable-st
 | **Argus** | Scan — antivirus & malware detection | ✅ **Ships today** | [ArgusPortable.zip in v1.2.14](https://github.com/TheRealJesusTheHacker/Argus.exe/releases/tag/v1.2.14) |
 | **NitroCore** | Tune — system optimization | ✅ **Ships today** | [NitroCorePortable.zip in v1.1.6](https://github.com/TheRealJesusTheHacker/NitroCore/releases/tag/v1.1.6) |
 | **VectorZip** | Pack — file archives & compression | ✅ **Ships today** | [VectorZipPortable.zip in v1.2.11](https://github.com/TheRealJesusTheHacker/VectorZip/releases/tag/v1.2.11) |
-| **Charon** | Update — driver updates, restore point first | ✅ **Ships today** | [CharonPortable.zip in v1.0.6](https://github.com/TheRealJesusTheHacker/Charon.exe/releases/tag/v1.0.6) |
+| **Charon** | Update — driver updates, restore point first | ✅ **Ships today** | [CharonPortable.zip in v1.0.6 — the bug-hunt build](https://sentinelsafeguard.net/products) |
 | **Lazarus** | Restore — file recovery, undelete, drive rescue & decrypt | ✅ **Ships today** | [LazarusPortable.zip in v1.0.5](https://github.com/TheRealJesusTheHacker/Lazarus.exe/releases/tag/v1.0.5) |
 | **Aegis** | Protect — file encryption & password vault | ✅ **Ships today** | [AegisPortable.zip in v1.1.2](https://github.com/TheRealJesusTheHacker/Aegis.exe/releases/tag/v1.1.2) |
 | **Beerus** | Destroy — secure drive destruction | ✅ **Ships today** — Beerus Portable, the app edition, is in this bundle; the Live Boot USB is 💾 by design | [BeerusPortable.zip in v0.6.4](https://github.com/TheRealJesusTheHacker/Beerus.exe/releases/tag/v0.6.4) |
