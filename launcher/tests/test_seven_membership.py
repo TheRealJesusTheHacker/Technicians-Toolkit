@@ -56,15 +56,18 @@ STICK_ENTRY = {
 }
 ENTRYPOINTS = [t["entrypoint"] for t in SEVEN]
 
-# The seven bundled pins, exactly as bundle 1.4.0 assembles them.
+# The seven bundled pins of record. Bundle 1.4.0 assembled the
+# previous Charon / Lazarus / Beerus pins; the 2026-11-30 pin sync
+# moved those three, and these are the pins the next assembly
+# builds from.
 EXPECTED_PINS = [
     ("Argus", "1.2.14", "v1.2.14", "ArgusPortable.zip"),
     ("NitroCore", "1.1.6", "v1.1.6", "NitroCorePortable.zip"),
     ("VectorZip", "1.2.11", "v1.2.11", "VectorZipPortable.zip"),
-    ("Charon", "1.0.5", "v1.0.5", "CharonPortable.zip"),
-    ("Lazarus", "1.0.4", "v1.0.4", "LazarusPortable.zip"),
+    ("Charon", "1.0.6", "v1.0.6", "CharonPortable.zip"),
+    ("Lazarus", "1.0.5", "v1.0.5", "LazarusPortable.zip"),
     ("Aegis", "1.1.2", "v1.1.2", "AegisPortable.zip"),
-    ("Beerus", "0.6.3", "v0.6.3", "BeerusPortable.zip"),
+    ("Beerus", "0.6.4", "v0.6.4", "BeerusPortable.zip"),
 ]
 
 
