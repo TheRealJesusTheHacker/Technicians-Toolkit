@@ -63,11 +63,13 @@ ENTRYPOINTS = [t["entrypoint"] for t in SEVEN]
 # Charon to the 2026-11-25 bug-hunt build (tag v1.0.6-bughunt,
 # commit fc1da15): the fixes were found and made there, so that
 # is the 1.0.6 the kit builds from; the October v1.0.6 tag
-# (263b24b) stands as history.
+# (263b24b) stands as history. Bundle 1.5.0 then moved NitroCore
+# to v1.1.7 and VectorZip to v1.2.12 under the owner's
+# 2026-12-02 order to re-pin and ship.
 EXPECTED_PINS = [
     ("Argus", "1.2.14", "v1.2.14", "ArgusPortable.zip"),
-    ("NitroCore", "1.1.6", "v1.1.6", "NitroCorePortable.zip"),
-    ("VectorZip", "1.2.11", "v1.2.11", "VectorZipPortable.zip"),
+    ("NitroCore", "1.1.7", "v1.1.7", "NitroCorePortable.zip"),
+    ("VectorZip", "1.2.12", "v1.2.12", "VectorZipPortable.zip"),
     ("Charon", "1.0.6", "v1.0.6-bughunt", "CharonPortable.zip"),
     ("Lazarus", "1.0.5", "v1.0.5", "LazarusPortable.zip"),
     ("Aegis", "1.1.2", "v1.1.2", "AegisPortable.zip"),
@@ -95,13 +97,14 @@ def _membership_bundle(root):
 def test_tools_json_seven_members_and_pins():
     config = _tools_json()
     # The seven bundled members' pins — Sphinx is not among them —
-    # and the bundle they assemble as: 1.4.0, the first without it.
+    # and the bundle they assemble as: 1.5.0 (1.4.0 was the first
+    # without it).
     assert [
         (t["name"], t["version"], t["tag"], t["artifact"]) for t in config["tools"]
     ] == EXPECTED_PINS
     assert "Sphinx" not in [t["name"] for t in config["tools"]]
-    assert config["bundle_version"] == "1.4.0"
-    assert config["zip_name"] == "TechniciansToolkit-v1.4.0.zip"
+    assert config["bundle_version"] == "1.5.0"
+    assert config["zip_name"] == "TechniciansToolkit-v1.5.0.zip"
     assert [e["name"] for e in config["linked"]] == ["Beerus — Live Boot"]
     # Nobody is absent: every member of the kit as it now stands is
     # in the bundle as files, so the honest shape is an empty list.
